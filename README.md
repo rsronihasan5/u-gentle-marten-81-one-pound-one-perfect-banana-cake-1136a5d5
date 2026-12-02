@@ -36,9 +36,9 @@ ONE POUND, ONE PERFECT BANANA CAKE
 2. Cream butter and sugar 4 min until pale and fluffy; add eggs one at a time.
 3. Stir in bananas; fold in flour, soda and salt until just combined.
 4. Bake 50-55 min until deep golden; a skewer in the centre comes out clean, the top springs back.
-5. Cool 10 min in the pan, then on a rack. A moist golden crumb, a caramelised crust, warm banana-butter aroma in every slice.
+5. Cool 10 min in the pan, then on a rack. Slice it warm: moist golden crumb, caramelised crust, ripe-banana aroma in every bite.
 VARIATIONS: Chocolate ripple - swap 50 g flour for cocoa, fold in 100 g dark choc chips. Walnut & spice - fold in 100 g chopped walnuts, 1 tsp cinnamon.
 TIPS: Moist crumb - stop folding once the flour disappears; overmixing makes it tough and dry. Even rise - room-temperature butter and eggs, middle shelf, door shut 30 min. Banana flavour - use black-skinned, fork-soft bananas; pale ones bake bland.
 ```
 
-996 characters — inside the 1–1000 character gate.
+999 characters — inside the 1–1000 character gate.
